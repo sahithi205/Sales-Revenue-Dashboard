@@ -1,2 +1,17 @@
-# Sales-Revenue-Dashboard
-Sales &amp; Revenue Analysis Dashboard developed using Tableau Public to visualize sales data, analyze customer behavior, and generate business insights through interactive charts and dashboards.
+# Sales & Revenue Analysis Dashboard
+
+## Objective
+Analyze sales and revenue data using Tableau.
+
+## Tools Used
+- Tableau Public
+- CSV Dataset
+
+## Features
+- Sales Analysis
+- Revenue Visualization
+- Customer Insights
+- Interactive Dashboard
+
+## Outcome
+Learned dashboard creation and business insight generation using Tableau.
